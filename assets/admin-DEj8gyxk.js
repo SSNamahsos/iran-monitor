@@ -1,0 +1,1 @@
+const t="iim.admin",n={get:()=>sessionStorage.getItem(t)??"",set:e=>sessionStorage.setItem(t,e)};function i(e,o){return{method:e,headers:{"x-requested-with":"iran-internet-monitor",...n.get()?{"x-admin-token":n.get()}:{}},body:void 0}}export{n as a,i as e};
